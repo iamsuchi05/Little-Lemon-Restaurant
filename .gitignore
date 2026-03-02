@@ -1,23 +1,182 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# 🚀 QUICK REFERENCE - Little Lemon Capstone
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+## Essential Commands (Copy & Paste)
 
-# testing
-/coverage
+### Initial Setup
+```bash
+# Create React App
+npx create-react-app little-lemon-booking
+cd little-lemon-booking
 
-# production
-/build
+# Install Dependencies
+npm install lucide-react
+npm install --save-dev @testing-library/react @testing-library/jest-dom @testing-library/user-event
+```
 
-# misc
-.DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+### Development
+```bash
+# Start Development Server
+npm start
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Run Tests
+npm test
+
+# Run Tests with Coverage
+npm test -- --coverage --watchAll=false
+
+# Build for Production
+npm run build
+```
+
+### Git Commands
+```bash
+# Initialize Git
+git init
+
+# Add All Files
+git add .
+
+# Commit Changes
+git commit -m "Initial commit: Complete Little Lemon booking system"
+
+# Add Remote (replace YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/little-lemon-booking.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+
+# Check Status
+git status
+
+# View Remote
+git remote -v
+```
+
+### Troubleshooting
+```bash
+# Reset node_modules
+rm -rf node_modules
+rm package-lock.json
+npm install
+
+# Kill Process on Port 3000 (Windows)
+netstat -ano | findstr :3000
+taskkill /PID <PID_NUMBER> /F
+
+# Kill Process on Port 3000 (Mac/Linux)
+lsof -ti:3000 | xargs kill -9
+
+# Clear npm Cache
+npm cache clean --force
+```
+
+## File Structure
+```
+little-lemon-booking/
+├── src/
+│   ├── App.js          ← Main component
+│   ├── App.css         ← Styles
+│   ├── App.test.js     ← Tests
+│   └── setupTests.js   ← Test config
+├── public/
+│   └── index.html
+├── package.json        ← Dependencies
+├── README.md           ← Documentation
+└── .gitignore         ← Git ignore
+```
+
+## Checklist Before Submit
+
+- [ ] `npm start` works
+- [ ] `npm test` passes
+- [ ] README has your info
+- [ ] Code on GitHub
+- [ ] Repository is Public
+- [ ] Copied GitHub URL
+
+## Coursera Submission
+
+**Project Title:**
+```
+Little Lemon Table Reservation System - Front-End Developer Capstone
+```
+
+**GitHub URL:**
+```
+https://github.com/YOUR_USERNAME/little-lemon-booking
+```
+
+## Common Issues & Fixes
+
+| Problem | Solution |
+|---------|----------|
+| npm not found | Install Node.js |
+| git not found | Install Git |
+| Port 3000 in use | Use `npm start -- --port 3001` |
+| Tests failing | Reinstall: `npm install` |
+| Git push fails | Use Personal Access Token |
+| Empty GitHub repo | Run `git push` again |
+
+## Key Features to Test
+
+1. ✅ Click "Reserve a Table"
+2. ✅ Try submitting empty form (errors should show)
+3. ✅ Fill valid data and submit
+4. ✅ Check confirmation page
+5. ✅ Click "Return to Home"
+
+## Grading Criteria
+
+- UX/UI Design ✅
+- Accessibility ✅
+- Unit Tests ✅
+- Form Validation ✅
+- Responsiveness ✅
+- Git Repository ✅
+- Code Quality ✅
+- Documentation ✅
+
+## URLs to Remember
+
+- **Node.js**: https://nodejs.org
+- **Git**: https://git-scm.com
+- **VS Code**: https://code.visualstudio.com
+- **GitHub**: https://github.com
+- **Your Repo**: https://github.com/YOUR_USERNAME/little-lemon-booking
+
+## Need Help?
+
+1. Read error messages carefully
+2. Check README.md
+3. Google the error
+4. Ask in Coursera forums
+5. Check SUBMISSION_GUIDE.md
+
+---
+
+**Quick Start:**
+```bash
+npx create-react-app little-lemon-booking
+cd little-lemon-booking
+# (copy files from this project)
+npm install lucide-react
+npm start
+```
+
+**Quick Submit:**
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/YOUR_USERNAME/little-lemon-booking.git
+git branch -M main
+git push -u origin main
+```
+
+Then submit GitHub URL to Coursera!
+
+---
+
+**You've got this!** 🚀🍋
+node_modules
